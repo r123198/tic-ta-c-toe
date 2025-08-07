@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+@layer components {
+    .game-cell {
+        @apply w-24 h-24 border border-white/20 flex items-center justify-center text-4xl font-bold cursor-pointer transition-all duration-300 hover:bg-white/10;
+    }
+    
+    .game-cell.winning {
+        @apply bg-green-500/20 border-green-500;
+    }
+    
+    .btn-primary {
+        @apply bg-white text-black px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-white/50;
+    }
+    
+    .btn-secondary {
+        @apply bg-transparent border border-white text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-white hover:text-black focus:outline-none focus:ring-2 focus:ring-white/50;
+    }
+    
+    .modal-overlay {
+        @apply fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50;
+    }
+    
+    .modal-content {
+        @apply bg-black border border-white/20 rounded-lg p-8 max-w-md w-full mx-4;
+    }
+}
